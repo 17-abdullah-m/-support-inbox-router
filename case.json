@@ -1,0 +1,21 @@
+{
+  "message": "My parcel arrived damaged",
+  "routes": [
+    [
+      "returns",
+      [
+        "damaged",
+        "refund"
+      ],
+      "Please share your order number."
+    ],
+    [
+      "dispatch",
+      [
+        "tracking",
+        "late"
+      ],
+      "Which shipment should I look up?"
+    ]
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "inbox-router",
+  "name": "Inbox Router",
+  "goal": "Route a message using matched phrases and draft a relevant first reply.",
+  "input": {
+    "message": "My parcel arrived damaged",
+    "routes": [
+      [
+        "returns",
+        [
+          "damaged",
+          "refund"
+        ],
+        "Please share your order number."
+      ],
+      [
+        "dispatch",
+        [
+          "tracking",
+          "late"
+        ],
+        "Which shipment should I look up?"
+      ]
+    ]
+  },
+  "alternative": {
+    "message": "Do you have tracking?"
+  },
+  "tool": "Match routing phrases",
+  "sector": "Customer service",
+  "columns": {
+    "routes": [
+      "Team",
+      "Phrases",
+      "Reply"
+    ]
+  }
+}
